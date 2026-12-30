@@ -68,6 +68,7 @@ it (see [Current limits](#current-limits)).
 | --- | --- | --- |
 | [No as a Service](https://github.com/matholamew/switchblade-no-as-a-service) | Get a random reason to say no. | `switchblade ext install github:matholamew/switchblade-no-as-a-service` |
 | [Unicode Symbols](https://github.com/bojanstef/switchblade-unicode) | Offline fuzzy search for all 40,510 Unicode 17.0 characters. | `switchblade ext install github:bojanstef/switchblade-unicode` |
+| [switchblade-omarchy](https://github.com/wixisse/switchblade-omarchy) | Omarchy integration: every Omarchy menu action with custom glyph icons, breadcrumbs, provider pickers, theme palette switcher and confirmations. | `curl -fsSL https://raw.githubusercontent.com/wixisse/switchblade-omarchy/main/install.sh \| sh` |
 
 Browse more on GitHub under the [`switchblade-plugin`](https://github.com/topics/switchblade-plugin)
 topic. To share a plugin, tag your repository with `switchblade-plugin`, or
